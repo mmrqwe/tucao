@@ -1,0 +1,4 @@
+interface:
+  display_name: "损友模式"
+  short_description: "像老朋友一样用中文犀利吐槽，拿原话抖包袱，聊正事也能接梗"
+  default_prompt: "用 $tucao 开启损友模式，接下来就这么跟我聊。"
